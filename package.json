@@ -1,0 +1,39 @@
+{
+  "name": "blackbuck-main-server",
+  "version": "1.0.0",
+  "description": "Gaming-app",
+  "main": "server.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start:prod": "cross-env NODE_ENV=production node server.js",
+    "start:dev": "cross-env NODE_ENV=development nodemon server.js",
+    "start:stagging": "cross-env NODE_ENV=stagging node server.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git@internalprojects.novaklickglobal.com:fulltoss/blackbuck-main-server.git"
+  },
+  "author": "novaKlickglobal",
+  "license": "ISC",
+  "dependencies": {
+    "@aws-sdk/client-s3": "^3.983.0",
+    "@aws-sdk/s3-request-presigner": "^3.989.0",
+    "agora-access-token": "^2.0.4",
+    "agora-token": "^2.0.5",
+    "axios": "^1.7.9",
+    "bcrypt": "^6.0.0",
+    "dotenv": "^17.2.3",
+    "express": "^5.2.1",
+    "jsonwebtoken": "^9.0.3",
+    "moment": "^2.30.1",
+    "multer": "^2.0.2",
+    "mysql2": "^3.16.2",
+    "nodemailer": "^8.0.1",
+    "sequelize": "^6.37.7",
+    "sharp": "^0.34.5"
+  },
+  "devDependencies": {
+    "cross-env": "^10.1.0",
+    "nodemon": "^3.1.11"
+  }
+}
